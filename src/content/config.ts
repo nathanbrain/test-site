@@ -34,7 +34,7 @@ export const recipeCollection = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
-    slug: z.string(),
+    slug: z.string().optional(),
     cuisine: z.string(),
     region: z.string().optional(),
     country: z.string(),
@@ -69,7 +69,7 @@ export const blogCollection = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
-    slug: z.string(),
+    slug: z.string().optional(),
     description: z.string(),
     author: z.string(),
     datePublished: z.string(),
